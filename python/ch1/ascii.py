@@ -1,0 +1,6 @@
+# char = "a" 
+# print(ord(char))
+# char = "A"
+# print(ord(char))
+ascii = 67
+print(chr(ascii))

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Room Booking Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form action="./response.html" method="post">
+        <fieldset>
+            <legend>Hotel Room Booking Form</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="tel">Phone:</label>
+            <input type="tel" id="tel" name="tel" placeholder="Enter your phone number" required>
+
+            <label for="cid">Check-in Date:</label>
+            <input type="date" id="cid" name="cid" required>
+
+            <label for="cod">Check-out Date:</label>
+            <input type="date" id="cod" name="cod" required>
+
+            <label for="room">Room Type:</label>
+            <select id="room" name="room" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="single">Single Room</option>
+                <option value="double">Double Room</option>
+                <option value="family">Family Room</option>
+            </select>
+
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" required>
+
+            <label for="requests">Special Requests:</label>
+            <textarea id="requests" name="requests" rows="4" placeholder="Enter any special requests..."></textarea>
+
+            <div class="buttons">
+                <input type="submit" value="Book Now">

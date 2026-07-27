@@ -1,0 +1,82 @@
+let numbers = [1,2,3,4,5];
+
+console.log(numbers[0]);
+console.log(numbers[1]);
+console.log(numbers[2]);
+console.log(numbers[3]);
+console.log(numbers[4]);
+
+
+let mixedArray = [1 ,"Hello",true, {name: "hululu"}, [1,2,3]];
+
+console.log(mixedArray[0]);
+console.log(mixedArray[1]);
+console.log(mixedArray[2]);
+console.log(mixedArray[3]);
+console.log(mixedArray[4]);
+console.log(mixedArray[5]);
+console.log(numbers.length);
+console.log(mixedArray.length);
+
+
+function greet(){
+    console.log("Hello, World!");
+}
+greet();
+
+
+function multiply(a,b){
+    return a * b ;
+}
+console.log(multiply(23,43));
+
+
+// function divide(a,b){
+//     return a/b ;
+// }
+// console.log(divide(45,9));
+
+let divide = function(a,b){
+    return a/b;
+}
+console.log(divide(10,8));
+
+let sayHi= () => console.log("Hi vansh bdmosh!");
+sayHi();
+
+let square = x => x*x;
+console.log(square(5));
+
+// const sum = (a,b)=> (a+b);
+// console.log(sum(2,9));
+
+
+let newarray = [1,2,3,4,5];
+let squareArray = newarray.map((num) => num*5);
+console.log(squareArray);
+
+let evenNumbers = [1,2,3,4,5];
+let filteredEvenNumbers = evenNumbers.filter(num => num % 2 === 0);
+console.log(filteredEvenNumbers);
+
+let sum = [1,2,3,4,5];
+let total = sum.reduce((accumulator,currentValue) => accumulator + currentValue, 0);
+console.log(total);
+
+let students = [
+    {name : "Alice" , marks : 85},
+     {name : "Bob" , marks : 89},
+      {name : "Charlie" , marks : 95}
+];
+
+let marks = students.map(student => student.marks);
+console.log(marks);
+let company = {
+    name : "Tech Solutions",
+    employees : 100,
+    location : "New York"
+};
+console.log(company.name);
+console.log(company.employees);
+console.log(company.location);
+company.employees = 120;

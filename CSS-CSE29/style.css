@@ -1,0 +1,21 @@
+p{
+   color:brown;
+   font-size: 25px;
+}
+
+.vs{
+    color:aqua
+}
+
+#vs1{
+    color:antiquewhite
+}
+
+div{
+    height: 200px;
+    width: 50px;
+    background-color: blue;
+    text-align: center;
+    padding: 5px;
+
+}
